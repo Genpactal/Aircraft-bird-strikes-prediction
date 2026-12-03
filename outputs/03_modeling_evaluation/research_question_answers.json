@@ -1,0 +1,6 @@
+{
+  "RQ1": "Among reports with observed phase/height, climb or approach at \u2264500 ft has damage rate 9.8%, versus 11.9% in other conditions (difference -2.1 percentage points). This is an unadjusted reported-strike association, not a causal comparison.",
+  "RQ2": "Speed: mean difference 0.407, Holm-adjusted p=0.574; no statistically significant evidence of a difference. Height_log: mean difference 1.038, Holm-adjusted p=1.19e-149; evidence of a difference. Height is tested on log1p(feet); missing measurements are excluded.",
+  "RQ3": "Within the declared named-bird illustration (groups \u2265100 training reports), species damage rates range from 0.5% (AMERICAN KESTREL) to 49.3% (CANADA GOOSE). Known quantity-group rates range from 3.6% to 25.9%. These descriptive differences are associations, not independent causal effects.",
+  "RQ4": "The selected Model 4 - Histogram Gradient Boosting has validation AP 0.467, versus dummy validation AP 0.086. Its frozen-rule test recall is 0.488, F1 0.461, and AP 0.465; test prevalence is 0.086. Test AP exceeds the constant-score prevalence reference."
+}

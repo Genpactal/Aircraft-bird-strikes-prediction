@@ -1,0 +1,193 @@
+model,feature,retained
+Model 3 - Random Forest,num__Incident Year,True
+Model 3 - Random Forest,num__Engines,True
+Model 3 - Random Forest,num__Speed,True
+Model 3 - Random Forest,num__Height_log,True
+Model 3 - Random Forest,num__Distance_log,True
+Model 3 - Random Forest,num__Month_sin,True
+Model 3 - Random Forest,num__Month_cos,True
+Model 3 - Random Forest,num__Birds_min_log,True
+Model 3 - Random Forest,num__Low_altitude,True
+Model 3 - Random Forest,num__Measurements_missing,True
+Model 3 - Random Forest,cat__Operator_1US AIRWAYS,True
+Model 3 - Random Forest,cat__Operator_ABX AIR,True
+Model 3 - Random Forest,cat__Operator_AMERICAN AIRLINES,True
+Model 3 - Random Forest,cat__Operator_AMERICAN EAGLE AIRLINES,True
+Model 3 - Random Forest,cat__Operator_BUSINESS,True
+Model 3 - Random Forest,cat__Operator_DELTA AIR LINES,True
+Model 3 - Random Forest,cat__Operator_FEDEX EXPRESS,True
+Model 3 - Random Forest,cat__Operator_JETBLUE AIRWAYS,True
+Model 3 - Random Forest,cat__Operator_MILITARY,True
+Model 3 - Random Forest,cat__Operator_NORTHWEST AIRLINES,True
+Model 3 - Random Forest,cat__Operator_PRIVATELY OWNED,True
+Model 3 - Random Forest,cat__Operator_SKYWEST AIRLINES,True
+Model 3 - Random Forest,cat__Operator_SOUTHWEST AIRLINES,True
+Model 3 - Random Forest,cat__Operator_UNITED AIRLINES,True
+Model 3 - Random Forest,cat__Operator_UNKNOWN,True
+Model 3 - Random Forest,cat__Operator_UPS AIRLINES,True
+Model 3 - Random Forest,cat__Operator_US AIRWAYS,True
+Model 3 - Random Forest,cat__Operator_infrequent_sklearn,True
+Model 3 - Random Forest,cat__Aircraft Type_A,True
+Model 3 - Random Forest,cat__Aircraft Type_B,True
+Model 3 - Random Forest,cat__Aircraft Type_UNKNOWN,True
+Model 3 - Random Forest,cat__Aircraft Type_infrequent_sklearn,True
+Model 3 - Random Forest,cat__Aircraft Mass_1,True
+Model 3 - Random Forest,cat__Aircraft Mass_2,True
+Model 3 - Random Forest,cat__Aircraft Mass_3,True
+Model 3 - Random Forest,cat__Aircraft Mass_4,True
+Model 3 - Random Forest,cat__Aircraft Mass_UNKNOWN,True
+Model 3 - Random Forest,cat__Aircraft Mass_infrequent_sklearn,True
+Model 3 - Random Forest,cat__Engine Type_A,True
+Model 3 - Random Forest,cat__Engine Type_C,True
+Model 3 - Random Forest,cat__Engine Type_D,True
+Model 3 - Random Forest,cat__Engine Type_F,True
+Model 3 - Random Forest,cat__Engine Type_UNKNOWN,True
+Model 3 - Random Forest,cat__Engine Type_infrequent_sklearn,True
+Model 3 - Random Forest,cat__FAA Region_ACE,True
+Model 3 - Random Forest,cat__FAA Region_AEA,True
+Model 3 - Random Forest,cat__FAA Region_AGL,True
+Model 3 - Random Forest,cat__FAA Region_ANE,True
+Model 3 - Random Forest,cat__FAA Region_ANM,True
+Model 3 - Random Forest,cat__FAA Region_ASO,True
+Model 3 - Random Forest,cat__FAA Region_ASW,True
+Model 3 - Random Forest,cat__FAA Region_AWP,True
+Model 3 - Random Forest,cat__FAA Region_FGN,True
+Model 3 - Random Forest,cat__FAA Region_UNKNOWN,True
+Model 3 - Random Forest,cat__FAA Region_infrequent_sklearn,True
+Model 3 - Random Forest,cat__Warning Issued_N,True
+Model 3 - Random Forest,cat__Warning Issued_UNKNOWN,True
+Model 3 - Random Forest,cat__Warning Issued_Y,True
+Model 3 - Random Forest,cat__Flight Phase_APPROACH,True
+Model 3 - Random Forest,cat__Flight Phase_CLIMB,True
+Model 3 - Random Forest,cat__Flight Phase_DESCENT,True
+Model 3 - Random Forest,cat__Flight Phase_EN ROUTE,True
+Model 3 - Random Forest,cat__Flight Phase_LANDING ROLL,True
+Model 3 - Random Forest,cat__Flight Phase_TAKEOFF RUN,True
+Model 3 - Random Forest,cat__Flight Phase_UNKNOWN,True
+Model 3 - Random Forest,cat__Flight Phase_infrequent_sklearn,True
+Model 3 - Random Forest,cat__Visibility_DAWN,True
+Model 3 - Random Forest,cat__Visibility_DAY,True
+Model 3 - Random Forest,cat__Visibility_DUSK,True
+Model 3 - Random Forest,cat__Visibility_NIGHT,True
+Model 3 - Random Forest,cat__Visibility_UNKNOWN,True
+Model 3 - Random Forest,cat__Precipitation_FOG,True
+Model 3 - Random Forest,cat__Precipitation_NONE,True
+Model 3 - Random Forest,cat__Precipitation_RAIN,True
+Model 3 - Random Forest,cat__Precipitation_UNKNOWN,True
+Model 3 - Random Forest,cat__Precipitation_infrequent_sklearn,True
+Model 3 - Random Forest,cat__Species Name_AMERICAN KESTREL,True
+Model 3 - Random Forest,cat__Species Name_BARN SWALLOW,True
+Model 3 - Random Forest,cat__Species Name_EASTERN MEADOWLARK,True
+Model 3 - Random Forest,cat__Species Name_EUROPEAN STARLING,True
+Model 3 - Random Forest,cat__Species Name_GULL,True
+Model 3 - Random Forest,cat__Species Name_HORNED LARK,True
+Model 3 - Random Forest,cat__Species Name_KILLDEER,True
+Model 3 - Random Forest,cat__Species Name_MOURNING DOVE,True
+Model 3 - Random Forest,cat__Species Name_RED-TAILED HAWK,True
+Model 3 - Random Forest,cat__Species Name_ROCK PIGEON,True
+Model 3 - Random Forest,cat__Species Name_SPARROW,True
+Model 3 - Random Forest,cat__Species Name_UNKNOWN BIRD,True
+Model 3 - Random Forest,cat__Species Name_UNKNOWN LARGE BIRD,True
+Model 3 - Random Forest,cat__Species Name_UNKNOWN MEDIUM BIRD,True
+Model 3 - Random Forest,cat__Species Name_UNKNOWN SMALL BIRD,True
+Model 3 - Random Forest,cat__Species Name_infrequent_sklearn,True
+Model 3 - Random Forest,flag__Height_missing,True
+Model 3 - Random Forest,flag__Speed_missing,True
+Model 3 - Random Forest,flag__Distance_missing,True
+Model 3 - Random Forest,flag__Birds_quantity_missing,True
+Model 4 - Histogram Gradient Boosting,num__Incident Year,True
+Model 4 - Histogram Gradient Boosting,num__Engines,True
+Model 4 - Histogram Gradient Boosting,num__Speed,True
+Model 4 - Histogram Gradient Boosting,num__Height_log,True
+Model 4 - Histogram Gradient Boosting,num__Distance_log,True
+Model 4 - Histogram Gradient Boosting,num__Month_sin,True
+Model 4 - Histogram Gradient Boosting,num__Month_cos,True
+Model 4 - Histogram Gradient Boosting,num__Birds_min_log,True
+Model 4 - Histogram Gradient Boosting,num__Low_altitude,True
+Model 4 - Histogram Gradient Boosting,num__Measurements_missing,True
+Model 4 - Histogram Gradient Boosting,cat__Operator_1US AIRWAYS,True
+Model 4 - Histogram Gradient Boosting,cat__Operator_ABX AIR,True
+Model 4 - Histogram Gradient Boosting,cat__Operator_AMERICAN AIRLINES,True
+Model 4 - Histogram Gradient Boosting,cat__Operator_AMERICAN EAGLE AIRLINES,True
+Model 4 - Histogram Gradient Boosting,cat__Operator_BUSINESS,True
+Model 4 - Histogram Gradient Boosting,cat__Operator_DELTA AIR LINES,True
+Model 4 - Histogram Gradient Boosting,cat__Operator_FEDEX EXPRESS,True
+Model 4 - Histogram Gradient Boosting,cat__Operator_JETBLUE AIRWAYS,True
+Model 4 - Histogram Gradient Boosting,cat__Operator_MILITARY,True
+Model 4 - Histogram Gradient Boosting,cat__Operator_NORTHWEST AIRLINES,True
+Model 4 - Histogram Gradient Boosting,cat__Operator_PRIVATELY OWNED,True
+Model 4 - Histogram Gradient Boosting,cat__Operator_SKYWEST AIRLINES,True
+Model 4 - Histogram Gradient Boosting,cat__Operator_SOUTHWEST AIRLINES,True
+Model 4 - Histogram Gradient Boosting,cat__Operator_UNITED AIRLINES,True
+Model 4 - Histogram Gradient Boosting,cat__Operator_UNKNOWN,True
+Model 4 - Histogram Gradient Boosting,cat__Operator_UPS AIRLINES,True
+Model 4 - Histogram Gradient Boosting,cat__Operator_US AIRWAYS,True
+Model 4 - Histogram Gradient Boosting,cat__Operator_infrequent_sklearn,True
+Model 4 - Histogram Gradient Boosting,cat__Aircraft Type_A,True
+Model 4 - Histogram Gradient Boosting,cat__Aircraft Type_B,True
+Model 4 - Histogram Gradient Boosting,cat__Aircraft Type_UNKNOWN,True
+Model 4 - Histogram Gradient Boosting,cat__Aircraft Type_infrequent_sklearn,True
+Model 4 - Histogram Gradient Boosting,cat__Aircraft Mass_1,True
+Model 4 - Histogram Gradient Boosting,cat__Aircraft Mass_2,True
+Model 4 - Histogram Gradient Boosting,cat__Aircraft Mass_3,True
+Model 4 - Histogram Gradient Boosting,cat__Aircraft Mass_4,True
+Model 4 - Histogram Gradient Boosting,cat__Aircraft Mass_UNKNOWN,True
+Model 4 - Histogram Gradient Boosting,cat__Aircraft Mass_infrequent_sklearn,True
+Model 4 - Histogram Gradient Boosting,cat__Engine Type_A,True
+Model 4 - Histogram Gradient Boosting,cat__Engine Type_C,True
+Model 4 - Histogram Gradient Boosting,cat__Engine Type_D,True
+Model 4 - Histogram Gradient Boosting,cat__Engine Type_F,True
+Model 4 - Histogram Gradient Boosting,cat__Engine Type_UNKNOWN,True
+Model 4 - Histogram Gradient Boosting,cat__Engine Type_infrequent_sklearn,True
+Model 4 - Histogram Gradient Boosting,cat__FAA Region_ACE,True
+Model 4 - Histogram Gradient Boosting,cat__FAA Region_AEA,True
+Model 4 - Histogram Gradient Boosting,cat__FAA Region_AGL,True
+Model 4 - Histogram Gradient Boosting,cat__FAA Region_ANE,True
+Model 4 - Histogram Gradient Boosting,cat__FAA Region_ANM,True
+Model 4 - Histogram Gradient Boosting,cat__FAA Region_ASO,True
+Model 4 - Histogram Gradient Boosting,cat__FAA Region_ASW,True
+Model 4 - Histogram Gradient Boosting,cat__FAA Region_AWP,True
+Model 4 - Histogram Gradient Boosting,cat__FAA Region_FGN,True
+Model 4 - Histogram Gradient Boosting,cat__FAA Region_UNKNOWN,True
+Model 4 - Histogram Gradient Boosting,cat__FAA Region_infrequent_sklearn,True
+Model 4 - Histogram Gradient Boosting,cat__Warning Issued_N,True
+Model 4 - Histogram Gradient Boosting,cat__Warning Issued_UNKNOWN,True
+Model 4 - Histogram Gradient Boosting,cat__Warning Issued_Y,True
+Model 4 - Histogram Gradient Boosting,cat__Flight Phase_APPROACH,True
+Model 4 - Histogram Gradient Boosting,cat__Flight Phase_CLIMB,True
+Model 4 - Histogram Gradient Boosting,cat__Flight Phase_DESCENT,True
+Model 4 - Histogram Gradient Boosting,cat__Flight Phase_EN ROUTE,True
+Model 4 - Histogram Gradient Boosting,cat__Flight Phase_LANDING ROLL,True
+Model 4 - Histogram Gradient Boosting,cat__Flight Phase_TAKEOFF RUN,True
+Model 4 - Histogram Gradient Boosting,cat__Flight Phase_UNKNOWN,True
+Model 4 - Histogram Gradient Boosting,cat__Flight Phase_infrequent_sklearn,True
+Model 4 - Histogram Gradient Boosting,cat__Visibility_DAWN,True
+Model 4 - Histogram Gradient Boosting,cat__Visibility_DAY,True
+Model 4 - Histogram Gradient Boosting,cat__Visibility_DUSK,True
+Model 4 - Histogram Gradient Boosting,cat__Visibility_NIGHT,True
+Model 4 - Histogram Gradient Boosting,cat__Visibility_UNKNOWN,True
+Model 4 - Histogram Gradient Boosting,cat__Precipitation_FOG,True
+Model 4 - Histogram Gradient Boosting,cat__Precipitation_NONE,True
+Model 4 - Histogram Gradient Boosting,cat__Precipitation_RAIN,True
+Model 4 - Histogram Gradient Boosting,cat__Precipitation_UNKNOWN,True
+Model 4 - Histogram Gradient Boosting,cat__Precipitation_infrequent_sklearn,True
+Model 4 - Histogram Gradient Boosting,cat__Species Name_AMERICAN KESTREL,True
+Model 4 - Histogram Gradient Boosting,cat__Species Name_BARN SWALLOW,True
+Model 4 - Histogram Gradient Boosting,cat__Species Name_EASTERN MEADOWLARK,True
+Model 4 - Histogram Gradient Boosting,cat__Species Name_EUROPEAN STARLING,True
+Model 4 - Histogram Gradient Boosting,cat__Species Name_GULL,True
+Model 4 - Histogram Gradient Boosting,cat__Species Name_HORNED LARK,True
+Model 4 - Histogram Gradient Boosting,cat__Species Name_KILLDEER,True
+Model 4 - Histogram Gradient Boosting,cat__Species Name_MOURNING DOVE,True
+Model 4 - Histogram Gradient Boosting,cat__Species Name_RED-TAILED HAWK,True
+Model 4 - Histogram Gradient Boosting,cat__Species Name_ROCK PIGEON,True
+Model 4 - Histogram Gradient Boosting,cat__Species Name_SPARROW,True
+Model 4 - Histogram Gradient Boosting,cat__Species Name_UNKNOWN BIRD,True
+Model 4 - Histogram Gradient Boosting,cat__Species Name_UNKNOWN LARGE BIRD,True
+Model 4 - Histogram Gradient Boosting,cat__Species Name_UNKNOWN MEDIUM BIRD,True
+Model 4 - Histogram Gradient Boosting,cat__Species Name_UNKNOWN SMALL BIRD,True
+Model 4 - Histogram Gradient Boosting,cat__Species Name_infrequent_sklearn,True
+Model 4 - Histogram Gradient Boosting,flag__Height_missing,True
+Model 4 - Histogram Gradient Boosting,flag__Speed_missing,True
+Model 4 - Histogram Gradient Boosting,flag__Distance_missing,True
+Model 4 - Histogram Gradient Boosting,flag__Birds_quantity_missing,True

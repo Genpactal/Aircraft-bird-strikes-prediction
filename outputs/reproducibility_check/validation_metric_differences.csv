@@ -1,0 +1,8 @@
+model,precision,recall,f1,roc_auc,pr_auc_ap
+Model 4 - Histogram Gradient Boosting,0.0,0.0,0.0,0.0,0.0
+Model 3 - Random Forest,0.0,0.0,0.0,0.0,0.0
+A plain logistic baseline,0.0,0.0,0.0,0.0,0.0
+Model 1 - Logistic regression,0.0,0.0,0.0,0.0,0.0
+A weighted logistic baseline,0.0,0.0,0.0,0.0,0.0
+Model 2 - KNN,0.0,0.0,0.0,0.0,0.0
+Dummy baseline,0.0,0.0,0.0,0.0,0.0

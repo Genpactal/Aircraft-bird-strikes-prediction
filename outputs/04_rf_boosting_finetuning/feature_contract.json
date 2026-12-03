@@ -1,0 +1,36 @@
+{
+  "columns": [
+    "Incident Year",
+    "Engines",
+    "Speed",
+    "Height_log",
+    "Distance_log",
+    "Month_sin",
+    "Month_cos",
+    "Birds_min_log",
+    "Low_altitude",
+    "Measurements_missing",
+    "Operator",
+    "Aircraft Type",
+    "Aircraft Mass",
+    "Engine Type",
+    "FAA Region",
+    "Warning Issued",
+    "Flight Phase",
+    "Visibility",
+    "Precipitation",
+    "Species Name",
+    "Height_missing",
+    "Speed_missing",
+    "Distance_missing",
+    "Birds_quantity_missing"
+  ],
+  "target": "Aircraft Damage",
+  "input_stage": "B-engineered A-cleaned data",
+  "thresholds": {
+    "Random Forest refined": 0.2196126643273457,
+    "Gradient Boosting refined": 0.3711313184642432,
+    "Random Forest original": 0.6227974674421768,
+    "Gradient Boosting original": 0.23292432281705458
+  }
+}

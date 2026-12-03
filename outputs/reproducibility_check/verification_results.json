@@ -1,0 +1,169 @@
+{
+  "status": "passed",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "executable": "C:\\Users\\user\\AppData\\Local\\Temp\\bird-strikes-repro-venv\\Scripts\\python.exe",
+  "stage_directory": "C:\\Users\\user\\AppData\\Local\\Temp\\bird-strikes-repro-b5xewnep",
+  "raw_sha256": "15f23b104d4d1da8270c10c8c4d8723d3c6a15a7511ed4e5a632e46141902309",
+  "source_notebooks": {
+    "A_preprocessing.ipynb": "1e6b735dbc9dee62d88967461839b6ea075c50f68d12d590153db6867c5c0a2a",
+    "B_eda_features.ipynb": "1b90618fde01c1bda201b02023c83c0cb57cd9fb31c8e86703126fbe9f68fd92",
+    "03_modeling_evaluation.ipynb": "8ae5d684a6cfb761b4786158531b6c29165d337aaffb88396adafca7af2f4e38"
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0",
+    "ipython": "9.19.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "metric_tolerance": 0.001,
+  "notebooks": [
+    {
+      "notebook": "A_preprocessing.ipynb",
+      "status": "passed",
+      "source_sha256": "1e6b735dbc9dee62d88967461839b6ea075c50f68d12d590153db6867c5c0a2a",
+      "seconds": 52.64,
+      "executed_copy": "outputs\\reproducibility_check\\notebooks\\A_preprocessing.ipynb"
+    },
+    {
+      "notebook": "B_eda_features.ipynb",
+      "status": "passed",
+      "source_sha256": "1b90618fde01c1bda201b02023c83c0cb57cd9fb31c8e86703126fbe9f68fd92",
+      "seconds": 184.11,
+      "executed_copy": "outputs\\reproducibility_check\\notebooks\\B_eda_features.ipynb"
+    },
+    {
+      "notebook": "03_modeling_evaluation.ipynb",
+      "status": "passed",
+      "source_sha256": "8ae5d684a6cfb761b4786158531b6c29165d337aaffb88396adafca7af2f4e38",
+      "seconds": 328.73,
+      "executed_copy": "outputs\\reproducibility_check\\notebooks\\03_modeling_evaluation.ipynb"
+    }
+  ],
+  "test_mode": "replay original cached predictions; new test inference forbidden",
+  "human_A_signoff": false,
+  "human_B_contribution_signoff": false,
+  "human_C_signoff": false,
+  "team_rehearsal_completed": false,
+  "original_sha256": {
+    "outputs\\03_modeling_evaluation\\selection_before_test.json": "8cdcca8d1f95b3ecd84030473bb9cdf96fb825ee76caa2246c4a4e88b02540a6",
+    "outputs\\03_modeling_evaluation\\final_test_evaluation_record.json": "8d55458b043f8e081aa8334060da583c70ab093dd6017da5b9587c539d6e8be8",
+    "outputs\\03_modeling_evaluation\\final_test_predictions.csv.gz": "6a56a1c33cac7eea7f4286ce744436c13f1573c01a9b139745eaf5d067d12270",
+    "outputs\\03_modeling_evaluation\\final_model_pipeline.joblib": "24206930f2ed158d225ecab35d1805bfe8c5329fe2815906f2d2b6eb6994d44e",
+    "outputs\\03_modeling_evaluation\\final_validation_test_metrics.csv": "310bf5adc4a803d7551c263ca33e473d70f1959685a146f6f64e03f2c68fcfb4",
+    "outputs\\03_modeling_evaluation\\validation_comparison_default_threshold.csv": "f6a53d2d265a4294d154b43f8b79779976c1fc1881e91dd771768b48242c09ad",
+    "A_preprocessing.ipynb": "1e6b735dbc9dee62d88967461839b6ea075c50f68d12d590153db6867c5c0a2a",
+    "B_eda_features.ipynb": "1b90618fde01c1bda201b02023c83c0cb57cd9fb31c8e86703126fbe9f68fd92",
+    "03_modeling_evaluation.ipynb": "8ae5d684a6cfb761b4786158531b6c29165d337aaffb88396adafca7af2f4e38"
+  },
+  "regenerated_split_checks": [
+    {
+      "split": "train",
+      "csv_content_sha256": "5924b40cb53bd89eae44b234b7d9746d53a345b0adec22a7bb95e4c20dfd20bd",
+      "content_identical": true,
+      "archive_bytes_identical": false
+    },
+    {
+      "split": "val",
+      "csv_content_sha256": "51c43d7d61f5547773473baf89024a0e391538300ec672a26cb8682a286b2a9c",
+      "content_identical": true,
+      "archive_bytes_identical": false
+    },
+    {
+      "split": "test",
+      "csv_content_sha256": "ba9466679f88e89139d81177610522a02fb38ba7920a2c0cb8c6ceacd2847caf",
+      "content_identical": true,
+      "archive_bytes_identical": false
+    }
+  ],
+  "gzip_normalization": "Original archive bytes copied only after decompressed CSV SHA256 equality; no data substitution.",
+  "B_winning_parameters": {
+    "logistic_best_params": {
+      "model__C": 10.0,
+      "model__class_weight": null,
+      "select__percentile": 100
+    },
+    "knn_best_params": {
+      "model__n_neighbors": 75,
+      "model__weights": "uniform",
+      "select__percentile": 100
+    }
+  },
+  "B_validation_results": [
+    {
+      "model": "Dummy (most frequent)",
+      "split": "validation",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "pr_auc": 0.08600091897687241
+    },
+    {
+      "model": "Notebook 1 LogReg baseline",
+      "split": "validation",
+      "precision": 0.21768037429204629,
+      "recall": 0.7871772039180766,
+      "f1": 0.3410493827160494,
+      "roc_auc": 0.848072792258154,
+      "pr_auc": 0.3893088270945905
+    },
+    {
+      "model": "Model 1 - Logistic regression",
+      "split": "validation",
+      "precision": 0.601957585644372,
+      "recall": 0.1642920747996438,
+      "f1": 0.25813221406086045,
+      "roc_auc": 0.8482670956998075,
+      "pr_auc": 0.39837714410359854
+    },
+    {
+      "model": "Model 2 - KNN",
+      "split": "validation",
+      "precision": 0.7432950191570882,
+      "recall": 0.08637577916295637,
+      "f1": 0.15476665337056242,
+      "roc_auc": 0.8395622007900466,
+      "pr_auc": 0.38493289935756375
+    }
+  ],
+  "max_validation_metric_difference": 0.0,
+  "test_metrics_replayed_identically": true,
+  "frozen_model_and_threshold_reproduced": true,
+  "new_test_prediction_calls": 0,
+  "final_test_metrics": {
+    "precision": 0.4362549800796813,
+    "recall": 0.48775055679287305,
+    "f1": 0.4605678233438486,
+    "roc_auc": 0.8743538557609064,
+    "pr_auc_ap": 0.4654858319432532
+  },
+  "original_artifacts_preserved": true,
+  "total_seconds": 565.74,
+  "source_formatting_after_run": {
+    "A_preprocessing.ipynb": {
+      "executed_file_sha256": "1e6b735dbc9dee62d88967461839b6ea075c50f68d12d590153db6867c5c0a2a",
+      "formatted_file_sha256": "896ea42fe0b4f9ce4a92d8de3a8e29c999f6daa4540864c23ec53057d150e980",
+      "canonical_cell_source_sha256": "79f92fcf99bb2fcb1f8a3de0f3d58a18c2ece112e33f0e63706383213911c25e",
+      "all_cell_sources_identical": true
+    }
+  },
+  "notebook_renames_after_verification": {
+    "03_modeling_evaluation.ipynb": {
+      "current_filename": "C_modeling_evaluation.ipynb",
+      "current_sha256": "c771875c8db23974a5545e3726023e16548088f66504554c7ac299f7e9ca5909",
+      "scope": "Filename, notebook title and internal notebook filename references; computed outputs unchanged."
+    },
+    "04_rf_boosting_finetuning.ipynb": {
+      "current_filename": "C_rf_boosting_finetuning.ipynb",
+      "current_sha256": "2fa71ed3e1417a7fe61fc7a6e66023179390aa5dc35bf5a590717d15fa54f18a",
+      "scope": "Filename, notebook title and internal notebook filename references; computed outputs unchanged."
+    }
+  }
+}

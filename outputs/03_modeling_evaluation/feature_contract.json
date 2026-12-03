@@ -1,0 +1,53 @@
+{
+  "input_stage": "B-engineered A-cleaned features",
+  "expected_columns": [
+    "Incident Year",
+    "Engines",
+    "Speed",
+    "Height_log",
+    "Distance_log",
+    "Month_sin",
+    "Month_cos",
+    "Birds_min_log",
+    "Low_altitude",
+    "Measurements_missing",
+    "Operator",
+    "Aircraft Type",
+    "Aircraft Mass",
+    "Engine Type",
+    "FAA Region",
+    "Warning Issued",
+    "Flight Phase",
+    "Visibility",
+    "Precipitation",
+    "Species Name",
+    "Height_missing",
+    "Speed_missing",
+    "Distance_missing",
+    "Birds_quantity_missing"
+  ],
+  "original_categorical_dtypes": {
+    "Incident Month": "string; missing -> UNKNOWN",
+    "Operator": "string; missing -> UNKNOWN",
+    "Aircraft Type": "string; missing -> UNKNOWN",
+    "Aircraft Mass": "string; missing -> UNKNOWN",
+    "Engine Type": "string; missing -> UNKNOWN",
+    "FAA Region": "string; missing -> UNKNOWN",
+    "Warning Issued": "string; missing -> UNKNOWN",
+    "Flight Phase": "string; missing -> UNKNOWN",
+    "Visibility": "string; missing -> UNKNOWN",
+    "Precipitation": "string; missing -> UNKNOWN",
+    "Species Name": "string; missing -> UNKNOWN",
+    "Species Quantity": "string; missing -> UNKNOWN"
+  },
+  "feature_formulas": {
+    "Month_sin": "sin(2*pi*(month-1)/12)",
+    "Month_cos": "cos(2*pi*(month-1)/12)",
+    "Birds_min_log": "log1p(lower bound: 1->1, 2-10->2, 11-100->11, Over 100->101); unknown->NaN",
+    "Birds_quantity_missing": "1 for unrecognized/unknown quantity, else 0",
+    "Low_altitude": "observed height <= 500ft -> 1, above -> 0, unknown -> NaN",
+    "Measurements_missing": "Height_missing + Speed_missing + Distance_missing"
+  },
+  "threshold": 0.23292432281705458,
+  "positive_class": 1
+}
