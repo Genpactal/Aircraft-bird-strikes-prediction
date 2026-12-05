@@ -1,0 +1,17 @@
+{
+  "model": "cat_interactions",
+  "family": "CatBoost",
+  "variant": "interactions",
+  "missing": "native",
+  "goal_threshold": 0.20251296626255358,
+  "oof_precision": 0.44670955739865126,
+  "oof_recall": 0.5500095438060698,
+  "oof_f1": 0.4930065443346593,
+  "oof_ap": 0.5145811651100853,
+  "oof_joint_target_met": false,
+  "f1_threshold": 0.2280669057183869,
+  "mean_train_ap": 0.5604374028893849,
+  "mean_cv_ap": 0.5147729976383731,
+  "std_cv_ap": 0.001640880327824093,
+  "train_minus_cv_ap": 0.045664405251011786
+}

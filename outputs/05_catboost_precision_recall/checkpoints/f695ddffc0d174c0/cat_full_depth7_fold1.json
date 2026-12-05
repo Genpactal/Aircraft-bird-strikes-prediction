@@ -1,0 +1,10 @@
+{
+  "signature": "f695ddffc0d174c03540a4ce7e48771af545009d20fa06d891c197f5cb84abc3",
+  "candidate": "cat_full_depth7",
+  "fold": 2,
+  "train_rows": 81248,
+  "heldout_rows": 40624,
+  "train_ap": 0.572371562023871,
+  "heldout_ap": 0.5147471404715775,
+  "seconds": 43.24144969996996
+}

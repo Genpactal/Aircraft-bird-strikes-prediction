@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "python": "3.12.10"
+  },
+  "candidate_count": 316,
+  "training_rows": 121872,
+  "validation_rows": 26116,
+  "protected_sha256": {
+    "outputs\\05_catboost_precision_recall\\cat_base_median_oof_predictions.csv.gz": "2a7cca563e4e847927fe14a2498388ff8b672ae6212a30295de51d425e654611",
+    "outputs\\05_catboost_precision_recall\\cat_base_native_oof_predictions.csv.gz": "d3b520ec8ca441d472e2c07e9b9c0206343cf3d6f68f0a7939d4d71997cd53ce",
+    "outputs\\05_catboost_precision_recall\\cat_groups_oof_predictions.csv.gz": "18a57d3add086875ad44cf313647ad08039026949c20977bebcbdda8a368cb6f",
+    "outputs\\05_catboost_precision_recall\\cat_interactions_oof_predictions.csv.gz": "9b32060e6a238a63eb5223bd9ebc03fa2c1f5398ea27ca2c15cda127b5cb3ee1",
+    "outputs\\05_catboost_precision_recall\\cat_full_oof_predictions.csv.gz": "cdf1ce7ac0b644c9d5b7ed6434e1067431ddb767dacc3f8589a9ab0275be61df",
+    "outputs\\05_catboost_precision_recall\\cat_full_depth5_oof_predictions.csv.gz": "66aa5c85791029c7a5d14cc8ef267c698869365e5aae9e1b549a97b3345c0196",
+    "outputs\\05_catboost_precision_recall\\cat_full_depth7_oof_predictions.csv.gz": "3a0b5bc227ca8965bdd5451fa30e9b71daa235311f7eef1c27b67f628786fcbb",
+    "outputs\\04_rf_boosting_finetuning\\random_forest_original_oof_predictions.csv.gz": "70e58aa0978f525c6984d1a24750d33237e49acfd75bc6558af2b94e2cdbc2c3",
+    "outputs\\04_rf_boosting_finetuning\\random_forest_refined_oof_predictions.csv.gz": "73444c4475daca64c1d1167fda9e1a8c99b4143e3cf254bae5301789f462b5c5",
+    "outputs\\04_rf_boosting_finetuning\\gradient_boosting_refined_oof_predictions.csv.gz": "723ad70117e806deb43bbb84c5791cdd6378f4f0d442a6d68f4974ebe2cc48da",
+    "outputs\\05_catboost_precision_recall\\run_manifest.json": "4996ff53b4fd3d5c3df47d41e25c16760814793c9c5ad8228f061843c3665d55",
+    "outputs\\05_catboost_precision_recall\\validation_probabilities.csv.gz": "f6413d59d4603e7845b6221494854dc389cef00efaaea8b566f2098f66471393",
+    "outputs\\06_recall_first_evaluation\\policies_before_validation.json": "7d8f2b5936cc4aa0a4394baa20810cb4a3d86253bd4904eb4cf7ebb9c0734ff7",
+    "outputs\\03_modeling_evaluation\\final_test_evaluation_record.json": "8d55458b043f8e081aa8334060da583c70ab093dd6017da5b9587c539d6e8be8",
+    "outputs\\03_modeling_evaluation\\final_model_pipeline.joblib": "24206930f2ed158d225ecab35d1805bfe8c5329fe2815906f2d2b6eb6994d44e"
+  },
+  "test_predictions_made": 0,
+  "model_refits": 0,
+  "selection_sha256": "0f2650c3db1406894ea7fcec2593897553f0db38d734f0a14e391fede8a25121",
+  "notebook_code_sha256": "2f3b95b0b30d5aad0dce4e8fab8c5564548ad51b7fa79a6a27fa4a34d16b11af"
+}

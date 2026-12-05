@@ -1,5 +1,13 @@
 # Notebook reproducibility report
 
+The results below describe the original full training run. Student C's four active
+notebooks have since been simplified for readability. They review saved results by
+default and include optional retraining where appropriate. The full reproduction
+script now uses the preserved original C training source at
+`outputs/reproducibility_check/source_before_simplification/C_modeling_evaluation.ipynb`.
+The simplified notebooks were checked separately; this historical run has not been
+relabelled as a fresh full reproduction of their new code.
+
 **Passed.** The automated A → B → C check used the pinned Python environment and an isolated working directory. A and B regenerated their outputs; C retrained its models and replayed the original frozen test predictions. This technical check does not record independent student sign-off or a completed team rehearsal.
 
 ## Execution results

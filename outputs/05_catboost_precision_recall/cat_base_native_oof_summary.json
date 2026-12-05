@@ -1,0 +1,17 @@
+{
+  "model": "cat_base_native",
+  "family": "CatBoost",
+  "variant": "base",
+  "missing": "native",
+  "goal_threshold": 0.20053676191045727,
+  "oof_precision": 0.4445044350173544,
+  "oof_recall": 0.5500095438060698,
+  "oof_f1": 0.49166062364031904,
+  "oof_ap": 0.5137305177637755,
+  "oof_joint_target_met": false,
+  "f1_threshold": 0.2239188483179595,
+  "mean_train_ap": 0.56269373858999,
+  "mean_cv_ap": 0.5138365634929705,
+  "std_cv_ap": 0.0016679172917241916,
+  "train_minus_cv_ap": 0.04885717509701948
+}

@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "notebooks": [
+    {
+      "notebook": "C_catboost_precision_recall.ipynb",
+      "status": "passed",
+      "code_lines": 222
+    },
+    {
+      "notebook": "C_modeling_evaluation.ipynb",
+      "status": "passed",
+      "code_lines": 256
+    },
+    {
+      "notebook": "C_recall_first_evaluation.ipynb",
+      "status": "passed",
+      "code_lines": 114
+    },
+    {
+      "notebook": "C_rf_boosting_finetuning.ipynb",
+      "status": "passed",
+      "code_lines": 184
+    }
+  ],
+  "original_artifacts_unchanged": 174,
+  "new_test_inference_calls": 0
+}

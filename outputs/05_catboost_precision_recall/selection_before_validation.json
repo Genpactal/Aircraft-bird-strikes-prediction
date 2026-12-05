@@ -1,0 +1,10 @@
+{
+  "model": "cat_groups",
+  "threshold": 0.2041580836177293,
+  "objective": "maximum OOF precision subject to recall >= minimum; AP then F1 tie breakers",
+  "minimum_precision": 0.45,
+  "minimum_recall": 0.55,
+  "training_joint_target_met": true,
+  "selected_before_validation_scoring": true,
+  "run_signature": "f695ddffc0d174c03540a4ce7e48771af545009d20fa06d891c197f5cb84abc3"
+}

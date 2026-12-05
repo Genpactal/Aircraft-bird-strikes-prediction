@@ -5,6 +5,8 @@ Run using the new environment's Python, from any directory:
 
 The original final model, selection, predictions and metrics are read-only inputs.
 No new inference on test rows is permitted. A separate human sign-off remains needed.
+Student-facing C notebooks now use a simpler workflow. This full historical
+reproduction runs C's preserved original source, not the simplified review notebook.
 """
 
 from __future__ import annotations
@@ -26,6 +28,14 @@ import traceback
 
 NOTEBOOKS = ["A_preprocessing.ipynb", "B_eda_features.ipynb", "C_modeling_evaluation.ipynb"]
 METRICS = ["precision", "recall", "f1", "roc_auc", "pr_auc_ap"]
+
+
+def notebook_sources(root: Path) -> dict[str, Path]:
+    sources = {name: root / name for name in NOTEBOOKS}
+    sources["C_modeling_evaluation.ipynb"] = (
+        root / "outputs/reproducibility_check/source_before_simplification/C_modeling_evaluation.ipynb"
+    )
+    return sources
 
 
 def digest(path: Path, *, decompressed: bool = False) -> str:
@@ -83,6 +93,11 @@ def write_report(root: Path, output: Path, report: dict) -> None:
 {rows}
 
 {naming_note}
+
+The student-facing C notebooks were simplified after the original experiment.
+Full reproduction uses the preserved original C source in
+`outputs/reproducibility_check/source_before_simplification/`, with the same training
+budgets and frozen-test guards. The simplified review notebook is not the full reproduction source.
 
 The machine-readable evidence is [verification_results.json](../outputs/reproducibility_check/verification_results.json). Executed notebook copies, including clearly marked verification instrumentation, are in [the verification notebook folder](../outputs/reproducibility_check/notebooks). The optional `C_rf_boosting_finetuning.ipynb` is a separate validation experiment, outside the required A → B → C chain.
 
@@ -149,8 +164,9 @@ def main() -> None:
     frozen_names = ["selection_before_test.json", "final_test_evaluation_record.json",
                     "final_test_predictions.csv.gz", "final_model_pipeline.joblib",
                     "final_validation_test_metrics.csv", "validation_comparison_default_threshold.csv"]
-    for name in NOTEBOOKS:
-        shutil.copy2(root / name, stage / name)
+    sources = notebook_sources(root)
+    for name, source in sources.items():
+        shutil.copy2(source, stage / name)
     (stage / "data/raw").mkdir(parents=True)
     shutil.copy2(raw, stage / "data/raw/database.csv")
     for name in frozen_names:
@@ -167,10 +183,12 @@ def main() -> None:
     )
     originals = {str((frozen / name).relative_to(root)): digest(frozen / name) for name in frozen_names}
     originals.update({name: digest(root / name) for name in NOTEBOOKS})
+    originals.update({str(path.relative_to(root)): digest(path) for path in sources.values()})
     report = {
         "status": "running", "python": sys.version, "executable": sys.executable,
         "stage_directory": str(stage), "raw_sha256": digest(raw),
-        "source_notebooks": {name: digest(root / name) for name in NOTEBOOKS},
+        "source_notebooks": {name: digest(path) for name, path in sources.items()},
+        "notebook_source_paths": {name: str(path.relative_to(root)) for name, path in sources.items()},
         "versions": {p: importlib.metadata.version(p) for p in
                      ["numpy", "pandas", "scipy", "scikit-learn", "matplotlib", "joblib",
                       "nbformat", "nbclient", "ipykernel", "ipython", "threadpoolctl"]},
@@ -233,7 +251,7 @@ def damage_probability(model, X):
             for cell in n.cells:
                 if cell.cell_type == "code":
                     cell.outputs, cell.execution_count = [], None
-            record = {"notebook": name, "status": "running", "source_sha256": digest(root / name)}
+            record = {"notebook": name, "status": "running", "source_sha256": digest(sources[name])}
             report["notebooks"].append(record)
             started = time.perf_counter()
             print(f"RUN {name}", flush=True)

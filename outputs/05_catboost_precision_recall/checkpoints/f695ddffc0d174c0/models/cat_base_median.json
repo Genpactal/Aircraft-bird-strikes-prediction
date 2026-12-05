@@ -1,0 +1,72 @@
+{
+  "signature": "f695ddffc0d174c03540a4ce7e48771af545009d20fa06d891c197f5cb84abc3",
+  "id": "cat_base_median",
+  "experiment": {
+    "id": "cat_base_median",
+    "variant": "base",
+    "missing": "median",
+    "params": {
+      "iterations": 150,
+      "depth": 6,
+      "learning_rate": 0.1,
+      "l2_leaf_reg": 5.0
+    }
+  },
+  "feature_columns": [
+    "Incident Year",
+    "Engines",
+    "Speed",
+    "Height_log",
+    "Distance_log",
+    "Month_sin",
+    "Month_cos",
+    "Birds_min_log",
+    "Low_altitude",
+    "Measurements_missing",
+    "Operator",
+    "Aircraft Type",
+    "Aircraft Mass",
+    "Engine Type",
+    "FAA Region",
+    "Warning Issued",
+    "Flight Phase",
+    "Visibility",
+    "Precipitation",
+    "Species Name",
+    "Height_missing",
+    "Speed_missing",
+    "Distance_missing",
+    "Birds_quantity_missing"
+  ],
+  "categorical_columns": [
+    "Operator",
+    "Aircraft Type",
+    "Aircraft Mass",
+    "Engine Type",
+    "FAA Region",
+    "Warning Issued",
+    "Flight Phase",
+    "Visibility",
+    "Precipitation",
+    "Species Name"
+  ],
+  "medians": {
+    "Incident Year": 2007.0,
+    "Engines": 2.0,
+    "Speed": 138.0,
+    "Height_log": 3.9318256327243257,
+    "Distance_log": 0.0,
+    "Month_sin": -0.4999999999999997,
+    "Month_cos": -0.4999999999999998,
+    "Birds_min_log": 0.6931471805599453,
+    "Low_altitude": 1.0,
+    "Measurements_missing": 1.0,
+    "Height_missing": 0.0,
+    "Speed_missing": 1.0,
+    "Distance_missing": 0.0,
+    "Birds_quantity_missing": 0.0
+  },
+  "fit_seconds": 45.43309110001428,
+  "model_sha256": "ad8314a6cb53bc0d4df9144fa972b00bdeee4d0cf1283f62d49dbcdd8c6d5301",
+  "model_file": "outputs\\05_catboost_precision_recall\\checkpoints\\f695ddffc0d174c0\\models\\cat_base_median.cbm"
+}

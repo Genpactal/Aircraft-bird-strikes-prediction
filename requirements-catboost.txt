@@ -1,0 +1,3 @@
+# Optional CatBoost experiment; keep the original reproducibility environment pins.
+-r requirements-reproducibility.txt
+catboost==1.2.10
