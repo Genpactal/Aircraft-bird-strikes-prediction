@@ -1,3 +1,0 @@
-# These artifacts are fingerprinted; preserve exact bytes across checkouts.
-data/** -text whitespace=cr-at-eol
-outputs/** -text whitespace=cr-at-eol

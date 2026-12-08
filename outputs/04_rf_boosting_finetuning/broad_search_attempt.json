@@ -1,6 +1,0 @@
-{
-  "status": "stopped after exceeding planned runtime; no completed model results",
-  "forest_candidates": 17,
-  "boosting_candidates_planned": 25,
-  "replacement": "focused full-training CV search and fair OOF threshold comparison"
-}
